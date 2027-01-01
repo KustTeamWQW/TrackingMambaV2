@@ -1,6 +1,6 @@
-# TrackingmambaV2
+# TrackingmambaV2_2
 
-TrackingmambaV2 is a UAV visual object tracking project for mountain-jungle scenes.  The implementation follows the main ideas of the TrackingMambaV2 paper:
+TrackingmambaV2_2 is a UAV visual object tracking project for mountain-jungle scenes.  The implementation follows the main ideas of the TrackingMambaV2_2 paper:
 
 - a Vision Mamba backbone with four-direction spatial scanning;
 - an EinFFT frequency-domain channel mixer;
@@ -11,7 +11,7 @@ The codebase is organized around the `trackingmambav2` model name.Compared to th
 
 ## Highlights
 
-TrackingmambaV2 targets challenging UAV tracking cases such as low light, camouflage, heavy vegetation, camera shake, occlusion, disappearance, and large target scale changes.
+TrackingmambaV2_2 targets challenging UAV tracking cases such as low light, camouflage, heavy vegetation, camera shake, occlusion, disappearance, and large target scale changes.
 
 The current implementation includes:
 
